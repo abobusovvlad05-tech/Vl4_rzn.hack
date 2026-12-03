@@ -1,0 +1,38 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074",
+    "ios": "2.2074"
+  },
+  "id": "student.gdmenu",
+  "name": "GD Menu",
+  "version": "v1.1.0",
+  "developer": "me",
+  "description": "Mod menu: noclip, speedhack, macro bot and an auto-solver that finishes levels.",
+  "settings": {
+    "noclip": {
+      "type": "bool",
+      "name": "Noclip",
+      "description": "You do not die from obstacles.",
+      "default": false
+    },
+    "speed": {
+      "type": "float",
+      "name": "Speedhack",
+      "description": "Game speed multiplier (raise it for faster auto-solving).",
+      "default": 1.0,
+      "min": 0.1,
+      "max": 10.0,
+      "control": { "slider": true }
+    },
+    "macro_mode": {
+      "type": "string",
+      "name": "Macro bot",
+      "description": "Off / Record / Play / AutoSolve (bot finds the way itself and saves a macro).",
+      "default": "Off",
+      "one-of": ["Off", "Record", "Play", "AutoSolve"]
+    }
+  }
+}
